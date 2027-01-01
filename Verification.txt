@@ -1,0 +1,50 @@
+> gira-booking@0.1.0 check
+> npm test && npm run lint && npm run build && npm run test:http
+> gira-booking@0.1.0 test
+> node --test tests/booking.test.mjs
+✔ Tehran midnight changes the seven-day window (3.383612ms)
+✔ reject malformed, non-JSON, invalid user and off-grid times (24.742691ms)
+✔ duplicate takes priority over full, canonical identity and independent slots (30.717759ms)
+✔ replaying DELETE never cancels the replacement (36.469997ms)
+✔ 12 simultaneous distinct writers get exactly two seats (1383.068143ms)
+✔ same identity across connections wins once (496.009631ms)
+✔ concurrent cancellations and new writes preserve the other booking (519.945653ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 3926.295194
+> gira-booking@0.1.0 lint
+> eslint
+> gira-booking@0.1.0 build
+> next build
+▲ Next.js 16.5.3 (Turbopack)
+✓ Running next.config.ts took 76ms
+  Creating an optimized production build ...
+✓ Compiled successfully in 1037ms
+  Running TypeScript ...
+  Finished TypeScript in 5.6s ...
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/5) ...
+  Generating static pages using 7 workers (1/5) 
+  Generating static pages using 7 workers (2/5) 
+  Generating static pages using 7 workers (3/5) 
+✓ Generating static pages using 7 workers (5/5) in 614ms
+  Finalizing page optimization ...
+Route (app)
+┌ ○ /
+├ ○ /_not-found
+├ ƒ /api/bookings
+├ ƒ /api/bookings/[id]
+└ ○ /icon.svg
+○  (Static)   prerendered as static content
+ƒ  (Dynamic)  server-rendered on demand
+> gira-booking@0.1.0 test:http
+> node tests/integration.mjs
+12 concurrent POST   |   2 x 201 CREATED   |   10 x 409 FULL
+Repeat user          |   409 DUPLICATE
+DELETE + POST        |   204   ->   201 CREATED
+Replay DELETE        |   204   |   2 seats still occupied

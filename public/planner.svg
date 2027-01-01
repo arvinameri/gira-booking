@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 180">
+<defs><linearGradient id="mint" x2=".4" y2="1"><stop stop-color="#e1ffb0"/><stop offset="1" stop-color="#95e7b8"/></linearGradient><pattern id="grid" width="29" height="22" patternUnits="userSpaceOnUse"><rect width="19" height="14" rx="4" fill="#2d7966"/></pattern></defs>
+<g fill="none" stroke="#80deb4" opacity=".39" transform="rotate(-19 175 90)"><ellipse cx="175" cy="90" rx="166" ry="59"/><ellipse cx="175" cy="90" rx="181" ry="74"/></g>
+<g transform="translate(106 36) rotate(-10 75 60)">
+<rect x="-5" y="7" width="144" height="116" rx="18" fill="#50ae89"/>
+<rect width="144" height="116" rx="18" fill="url(#mint)"/>
+<path d="M0 32H144" stroke="#438b71" stroke-width="2"/>
+<path d="M32 -8V14M112 -8V14" stroke="#fcfff4" stroke-width="11" stroke-linecap="round"/>
+<rect transform="translate(19 45)" width="110" height="59" fill="url(#grid)"/>
+</g><circle cx="245" cy="123" r="34" fill="#16493f"/><circle cx="248" cy="119" r="31" fill="#fdfce6"/><path d="m234 119 10 10 18-21" stroke="#1f765d" fill="none" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+<path id="s" fill="#defc9a" d="M64 52q0 15 15 15-15 0-15 15 0-15-15-15 15 0 15-15"/><use href="#s" x="222" y="-28"/><circle cx="80" cy="141" r="4" fill="#fff"/><circle cx="322" cy="84" r="3" fill="#cfff91"/></svg>
