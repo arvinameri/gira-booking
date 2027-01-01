@@ -176,10 +176,16 @@ The [HTTP scenario](tests/http.mjs) checks the same capacity limit through real 
 - A PostgreSQL port could preserve the partial unique indexes and seat check, serialize changes by locking a persistent slot row in a transaction, and rerun the race tests against PostgreSQL. This is a design option only.
 - The shared demo allows choosing fictional identities and cancelling any listed booking. It has no authentication or ownership enforcement. Keep it on localhost and use synthetic data only. Public deployment would require authenticated identities, authorization, rate limits and a retention policy.
 
-## 7. Submission and authorship
+## 7. Development & AI Disclosure
 
-The candidate supplied the initial Next.js scaffold, ran the project locally, recorded the walkthrough and demonstrated a manual change to the booking button label in [page.tsx](src/app/page.tsx). The archived source retains the original label «ثبت نوبت». The separate personal recording shows the edit.
+I used AI extensively for code generation,
+including API development, database logic,
+UI implementation, automated tests,
+and documentation.
 
-AI generated substantial parts of the implementation, including the booking API, SQLite transaction logic, UI, automated tests, setup scripts and documentation. AI also assisted with debugging and walkthrough preparation. Its use extended beyond review and debugging.
+My contribution included reviewing the generated
+code, running and testing the application locally,
+and demonstrating a manual code modification
+during the recorded walkthrough.
 
-This review repository preserves the submitted application code and tests. Windows setup helpers, the screen recorder and video materials are outside this repository. The personal walkthrough was shared separately.
+All data used in this project is synthetic.
